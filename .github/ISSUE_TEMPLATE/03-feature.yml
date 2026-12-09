@@ -1,0 +1,26 @@
+name: "Feature suggestion"
+description: "Suggest a launcher, control, accessibility, or platform improvement."
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: "Check existing issues first to avoid duplicates. Do not attach ROMs, saves, BIOS files, executables, or unredacted logs."
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What is hard or missing today?"
+      description: "Describe the problem and who it affects."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "What would improve it?"
+      description: "Include a specific outcome we can test."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Platform, workaround, or example"
+      description: "Add details if they help clarify the request."

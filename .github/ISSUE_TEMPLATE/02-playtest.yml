@@ -1,0 +1,46 @@
+name: "Compatibility test"
+description: "Record what passed, failed, or was not tested on your setup."
+title: "[Test] "
+body:
+  - type: markdown
+    attributes:
+      value: "Successful tests are useful too. Only report checks you actually ran. Do not attach ROMs, saves, BIOS files, executables, or unredacted logs."
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Platform"
+      options:
+        - "Windows x64"
+        - "Other Windows setup (include OS and architecture below)"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Release and environment"
+      description: "Release tag or commit, Windows version, CPU architecture, and GPU/driver if relevant. Don't paste serial numbers, account names, or full local paths."
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: "Overall result"
+      options:
+        - "Passed the checks listed below"
+        - "Partial pass"
+        - "Failed"
+        - "Blocked before testing"
+    validations:
+      required: true
+  - type: textarea
+    id: matrix
+    attributes:
+      label: "Test results"
+      description: "Mark each PASS / FAIL / NOT TESTED: build or install; game launch; first level; audio; keyboard/controller; save and reload. Note where you stopped."
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Details and evidence"
+      description: "Include reproducible steps for failures. An optional screenshot or a redacted log excerpt is enough."

@@ -1,0 +1,55 @@
+# Cartridge dumps, firmware and game-derived data
+*.nds
+*.srl
+*.rom
+*.bin
+*.bios
+*.firmware
+*.sav
+*.dsv
+*.state
+*.ss[0-9]
+roms/
+dumps/
+*Personal*DUMP*/
+bios/
+firmware/
+saves/
+savestates/
+states/
+assets/
+generated/
+title-banks/
+runtime-data/
+local/
+build/
+out/
+dist/
+verified-source-*/
+
+# Executables, libraries, dependencies, and archives
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.a
+*.lib
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# Local settings and credentials
+.env
+.env.*
+*.log
+*.lnk
+.DS_Store
+Thumbs.db
+
+# Upstream Linux package contents
+SonicRush/
+*.so
+*.so.*

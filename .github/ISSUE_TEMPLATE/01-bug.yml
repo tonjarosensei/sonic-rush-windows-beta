@@ -1,0 +1,49 @@
+name: "Bug report"
+description: "Report unexpected behavior or a failed build or launch."
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "One problem per report. Do not attach ROMs, saves, BIOS files, executables, or unredacted logs."
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Platform"
+      options:
+        - "Windows x64"
+        - "Other Windows setup (include OS and architecture below)"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Release and environment"
+      description: "Release tag or commit, Windows version, CPU architecture, and GPU/driver if relevant. Don't paste serial numbers, account names, or full local paths."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "Include what you clicked or ran and where it failed. Use placeholders for local paths."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected result"
+      description: "What should have happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual result"
+      description: "What actually happened? Include the exact error and how often it happens."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Relevant evidence"
+      description: "Optional: a screenshot or a short redacted log excerpt. No downloads or executable attachments."
