@@ -10,6 +10,10 @@ This unofficial, source-only beta builds Sonic Rush for **Windows x64** using yo
 
 [Windows guide](WINDOWS.md) · [Controls](CONTROLS.md) · [Report a compatibility test](CONTRIBUTING.md)
 
+## Follow the project
+
+[Download Public Beta 2](https://github.com/tonjarosensei/sonic-rush-windows-beta/releases/tag/v0.2.0-beta.2) · [Tonjaro on X](https://x.com/tonjarosensei) · [Tonjaro on Reddit](https://www.reddit.com/user/tonjarosensei/)
+
 ## What was tested
 
 A fresh build of the tagged Windows scripts completed on one Windows PC. The newly built executable accepted the ROM, opened when passed that ROM directly, and closed cleanly. The build script’s graphical ROM chooser was checked separately. Tonjaro reported completing the single-player campaign on an earlier build. A fresh setup on a second PC, save/reload on the current beta, multiplayer, and the complete GitHub ZIP-to-first-launch flow are not yet verified.
